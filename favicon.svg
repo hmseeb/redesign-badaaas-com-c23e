@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BadAAAS AI">
+  <rect width="64" height="64" rx="14" fill="#10151A"/>
+  <path d="M24 15a28 28 0 0 1 28 28" fill="none" stroke="#FF4D14" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M24 27a16 16 0 0 1 16 16" fill="none" stroke="#FF4D14" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="24" cy="43" r="5.5" fill="#FF4D14"/>
+</svg>
